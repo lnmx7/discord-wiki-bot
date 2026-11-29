@@ -1,2 +1,23 @@
-# discord-wiki-bot
-Slash command /wiki that shows a summary of any topic from Arabic or English Wikipedia with a link to the full article. Handles disambiguation pages and missing topics. 🌐 https://ahmadds.qzz.io/w/discord-wiki-bot
+# Discord Wikipedia Bot
+
+> Slash command /wiki that shows a summary of any topic from Arabic or English Wikipedia with a link to the full article. Handles disambiguation pages and missing topics.
+
+[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-wiki-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/discord_wiki_bot.zip)
+
+**Version:** 1.0.0  
+`Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Wikipedia` `Search`
+
+## 🚀 طريقة التشغيل
+1. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
+2. أنشئ بوتاً وانسخ التوكن و Application ID، وضعهما في `.env`
+3. ثبّت الحزم بالأمر `npm install` ثم شغّل البوت بالأمر `npm start`
+4. استخدم `/wiki query:الذكاء الاصطناعي` واختر اللغة اختيارياً
+
+## 📝 بالعربي
+
+**بوت ويكيبيديا لديسكورد**
+
+بوت يعرض ملخص أي موضوع من ويكيبيديا العربية أو الإنجليزية بأمر /wiki، مع رابط الصفحة الكاملة، ويتعامل مع صفحات التوضيح والمواضيع غير الموجودة.
+
+---
+Made with ❤️ — more projects at https://ahmadds.qzz.io
